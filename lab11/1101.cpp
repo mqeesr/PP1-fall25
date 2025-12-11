@@ -1,0 +1,15 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+long long factorial(int n, int k){
+    if(k != n) return k * factorial(n, k + 1);
+    return n;
+}
+
+int main(){
+
+    int n; cin >> n;
+
+    if(n == 0) cout << 1;
+    else cout << factorial(n, 1);
+}
